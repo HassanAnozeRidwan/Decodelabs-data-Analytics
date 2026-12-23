@@ -1,6 +1,8 @@
 DecodeLabs Data Analytics: Project 1 (Data Cleaning & Preparation)
 
 Intern: Ridwan Hassan
+
+
 Program: DecodeLabs Internship
 Tool used: Excel Power Query 
 
